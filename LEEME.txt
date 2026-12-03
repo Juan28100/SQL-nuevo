@@ -1,0 +1,7 @@
+Maizal Rojizo SQL Farm — Windows x64 portable
+
+Ejecuta MaizalRojizo_SQLFarm.exe. No requiere instalación.
+Mantén juntos el .exe, la carpeta MaizalRojizo_SQLFarm_Data y los DLL/runtime incluidos.
+WASD o flechas: caminar. Cámara en primera persona: ratón para mirar izquierda/derecha y arriba/abajo; PageUp/PageDown también inclinan. Esc libera el cursor; clic vuelve a capturarlo. E: tablero; en el terminal, Esc cierra.
+Resuelve los 32 retos (8 niveles, 4 respuestas correctas por nivel) para liberar el sendero.
+Las consultas se simulan en memoria; no se conecta a una base de datos externa.
